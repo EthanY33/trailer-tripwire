@@ -34,6 +34,7 @@ Measurable pattern tells, derived empirically by comparing an AI-generated trail
 | **Audio peak** | WARN | sample peak > -1 dBFS | Clipping risk. Streaming platforms target a -1 dBTP true-peak ceiling. |
 | **Median shot length** | WARN / NOTE | < 0.4s (WARN), > 15s (NOTE) | Outside human-editor range: music-video churn on one end, slideshow on the other. |
 | **Silent ratio** | WARN | > 30% of buckets below -50 dBFS | Dead air. Composed trailer music carries continuously. |
+| **No audio track** | NOTE | video longer than 12s | Only right for a short silent loop on a web page. |
 | **Resolution** | WARN | frame width < 1080 px | Below typical platform minimums. |
 | **Palette hue families** | NOTE | < 4 distinct | Stuck in one mood. Monochrome is sometimes intentional but often an AI default. |
 
