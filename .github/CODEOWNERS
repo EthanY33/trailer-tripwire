@@ -1,0 +1,14 @@
+# The files that decide what passes.
+/.github/                @EthanY33
+/.claude/                @EthanY33
+/scripts/check.sh        @EthanY33
+/test/                   @EthanY33
+/package.json            @EthanY33
+/package-lock.json       @EthanY33
+/REVIEW.md               @EthanY33
+
+# Risky paths: the first two rewrite a hook in somebody else's repo, the third
+# picks which git, ffprobe and yt-dlp get started.
+/src/hook-compose.mjs    @EthanY33
+/src/install-hooks.mjs   @EthanY33
+/src/resolve-bin.mjs     @EthanY33
